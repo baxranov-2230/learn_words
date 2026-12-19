@@ -310,24 +310,17 @@ export function SideNav({ mobileOpen, onClose }: Props) {
           mobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         }`}
       >
-        <div
-          className="relative h-full flex flex-col dark:bg-slate-900 dark:border-r dark:border-slate-800"
-          style={{
-            background: 'linear-gradient(165deg, #ffffff 0%, #f0fbf9 45%, #e3f7f3 100%)',
-            borderRight: '1px solid rgba(20,184,166,0.14)',
-            backdropFilter: 'blur(20px)',
-          }}
-        >
+        <div className="side-nav-surface relative h-full flex flex-col">
           {/* Decorative mesh top-left */}
           <div className="pointer-events-none absolute top-0 left-0 w-full h-48 overflow-hidden rounded-tl-none">
-            <div className="absolute -top-8 -left-8 w-40 h-40 rounded-full bg-teal-200/30 blur-3xl" />
-            <div className="absolute top-4 right-0 w-24 h-24 rounded-full bg-emerald-200/25 blur-2xl" />
+            <div className="absolute -top-8 -left-8 w-40 h-40 rounded-full bg-teal-200/30 dark:bg-sky-500/20 blur-3xl animate-float" />
+            <div className="absolute top-4 right-0 w-24 h-24 rounded-full bg-emerald-200/25 dark:bg-violet-500/20 blur-2xl animate-breathe" />
           </div>
           {/* Dot pattern */}
           <div className="pointer-events-none absolute top-0 inset-x-0 h-full bg-dot-pattern opacity-30 dark:opacity-50" />
 
           {/* Header / logo */}
-          <div className="relative flex items-center gap-3 px-4 py-5 dark:border-b dark:border-slate-800" style={{ borderBottom: '1px solid rgba(20,184,166,0.14)' }}>
+          <div className="relative flex items-center gap-3 px-4 py-5 side-nav-edge-b">
             <button
               onClick={(e) => handleNav('/', e as any)}
               className="flex items-center gap-2.5 min-w-0 flex-1 group text-left"
@@ -404,15 +397,14 @@ export function SideNav({ mobileOpen, onClose }: Props) {
           </nav>
 
           {/* Footer */}
-          <div className="relative p-3 space-y-2 dark:border-t dark:border-slate-800" style={{ borderTop: '1px solid rgba(20,184,166,0.14)' }}>
+          <div className="relative p-3 space-y-2 side-nav-edge-t">
             {user && (
               <>
                 {/* Expanded user pill */}
                 <div
-                  className={`flex items-center gap-2.5 p-2 rounded-xl dark:bg-slate-800/60 transition-all duration-300 ${
+                  className={`user-pill flex items-center gap-2.5 p-2 rounded-xl transition-all duration-300 ${
                     collapsed ? 'lg:hidden' : ''
                   }`}
-                  style={{ background: 'rgba(204,251,241,0.5)' }}
                 >
                   <div className="relative flex-shrink-0">
                     <div className="w-9 h-9 rounded-full bg-gradient-to-br from-primary-500 via-primary-600 to-sky-500 text-white flex items-center justify-center text-sm font-bold shadow-md">

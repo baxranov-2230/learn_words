@@ -79,6 +79,28 @@ export default {
           600: '#dc2626',
           700: '#b91c1c',
         },
+        // Dark-mode surfaces — deep indigo-navy instead of flat slate
+        night: {
+          50:  '#e8eeff',
+          100: '#c9d6f5',
+          200: '#94a9d8',
+          300: '#6b83bb',
+          400: '#3f5590',
+          500: '#2a3c6d',
+          600: '#1c2b4d',
+          700: '#16223f',
+          800: '#101a33',
+          900: '#0a1122',
+          950: '#070b1a',
+        },
+        // Neon accents for dark-mode highlights
+        neon: {
+          teal:   '#2dd4bf',
+          cyan:   '#22d3ee',
+          blue:   '#60a5fa',
+          violet: '#c084fc',
+          pink:   '#f472b6',
+        },
       },
       screens: {
         xs: '480px',
@@ -161,6 +183,40 @@ export default {
           '0%, 100%': { transform: 'scale(1) rotate(-2deg)', opacity: '1' },
           '50%': { transform: 'scale(1.08) rotate(2deg)', opacity: '0.92' },
         },
+        'aurora-drift': {
+          '0%': { transform: 'translate3d(0, 0, 0) scale(1)' },
+          '33%': { transform: 'translate3d(3%, -2.5%, 0) scale(1.06)' },
+          '66%': { transform: 'translate3d(-2.5%, 2%, 0) scale(1.02)' },
+          '100%': { transform: 'translate3d(1.5%, 1.5%, 0) scale(1.08)' },
+        },
+        'aurora-text': {
+          '0%': { backgroundPosition: '0% 50%' },
+          '100%': { backgroundPosition: '300% 50%' },
+        },
+        'breathe': {
+          '0%, 100%': { opacity: '0.55', transform: 'translateX(-50%) scale(1)' },
+          '50%': { opacity: '1', transform: 'translateX(-50%) scale(1.12)' },
+        },
+        'glow-pulse': {
+          '0%, 100%': { boxShadow: '0 0 18px -6px rgba(96, 165, 250, 0.6)' },
+          '50%': { boxShadow: '0 0 34px -4px rgba(96, 165, 250, 1)' },
+        },
+        'slide-in-left': {
+          '0%': { opacity: '0', transform: 'translateX(-18px)' },
+          '100%': { opacity: '1', transform: 'translateX(0)' },
+        },
+        'blur-in': {
+          '0%': { opacity: '0', filter: 'blur(10px)', transform: 'scale(0.97)' },
+          '100%': { opacity: '1', filter: 'blur(0)', transform: 'scale(1)' },
+        },
+        'tilt-in': {
+          '0%': { opacity: '0', transform: 'perspective(700px) rotateX(-12deg) translateY(16px)' },
+          '100%': { opacity: '1', transform: 'perspective(700px) rotateX(0) translateY(0)' },
+        },
+        'ripple': {
+          '0%': { transform: 'scale(0.6)', opacity: '0.7' },
+          '100%': { transform: 'scale(2.2)', opacity: '0' },
+        },
       },
       animation: {
         'fade-in-up': 'fade-in-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both',
@@ -177,6 +233,14 @@ export default {
         'gradient-shift': 'gradient-shift 8s ease infinite',
         'spin-slow': 'spin-slow 20s linear infinite',
         'flame-flicker': 'flame-flicker 1.6s ease-in-out infinite',
+        'aurora-drift': 'aurora-drift 26s ease-in-out infinite alternate',
+        'aurora-text': 'aurora-text 9s linear infinite',
+        'breathe': 'breathe 9s ease-in-out infinite',
+        'glow-pulse': 'glow-pulse 2.6s ease-in-out infinite',
+        'slide-in-left': 'slide-in-left 0.5s cubic-bezier(0.22, 1, 0.36, 1) both',
+        'blur-in': 'blur-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both',
+        'tilt-in': 'tilt-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both',
+        'ripple': 'ripple 1.2s ease-out infinite',
       },
       fontFamily: {
         display: ['"Nunito"', '"Baloo 2"', 'system-ui', 'sans-serif'],
